@@ -1,0 +1,500 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<!-- Modified by Jukka Poikolainen / Poikosoft | https://www.poikosoft.com -->
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="Assembly">
+      <UniqueIdentifier>{C49139B9-FD2D-5E84-A7A1-D13E4128450E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assembly\AVX">
+      <UniqueIdentifier>{4D0DE2CD-5086-535F-8B4D-A6B9DF57B670}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assembly\CPU detection">
+      <UniqueIdentifier>{2C60AA5A-778A-5C25-8509-8D2EFAECE03E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assembly\SSE">
+      <UniqueIdentifier>{126B49BF-D999-51F4-817B-0C44C3B56E43}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Compatibility">
+      <UniqueIdentifier>{D6C52F12-07DE-5BCE-B497-AF66BFB0BFEA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Configuration">
+      <UniqueIdentifier>{AFA71AF7-54C8-561B-A1A0-F68DA51F9DE2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Decoder C">
+      <UniqueIdentifier>{CB421BE7-9995-56EB-9139-19352AF2F369}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Internal headers">
+      <UniqueIdentifier>{C92504D5-11C1-5EE8-A56C-618A138F5578}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Public headers">
+      <UniqueIdentifier>{8A5D7634-E53E-5F41-A0A4-017789131393}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mp3pro">
+      <UniqueIdentifier>{C34A1D02-E4AA-4BF2-BC26-ECA2A13B5B9B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\libmpg123\parse.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\frame.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\format.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\dct64.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\equalizer.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\id3.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\optimize.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\readers.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\tabinit.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\libmpg123.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\index.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\icy.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\icy2utf8.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\layer1.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\layer2.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\layer3.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\ntom.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\synth_8bit.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\synth.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\synth_s32.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\synth_real.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\stringbuf.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\feature.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\lfs_wrap.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\dither.c">
+      <Filter>Decoder C</Filter>
+    </ClCompile>
+    <ClCompile Include="src\compat\compat.c">
+      <Filter>Compatibility</Filter>
+    </ClCompile>
+    <ClCompile Include="src\compat\compat_str.c">
+      <Filter>Compatibility</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="windows\config.h">
+      <Filter>Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\aarch64_defs.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\costabs.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\decode.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\dither.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\dither_impl.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\frame.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\gapless.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\getbits.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\getcpuflags.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\huffman.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\icy.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\icy2utf8.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\id3.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\index.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\init_costabs.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\init_layer12.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\init_layer3.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\l12tabs.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\l2tables.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\l3bandgain.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\l3tabs.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\lfs_wrap.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mangle.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mpeghead.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mpg123lib_intern.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\newhuffman.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\optimize.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\parse.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\reader.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\synth.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\synth_8bit.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\synth_mono.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\synth_ntom.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\synth_sse3d.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\synths.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\x86_64_defs.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\compat\compat.h">
+      <Filter>Compatibility</Filter>
+    </ClInclude>
+    <ClInclude Include="src\compat\wpathconv.h">
+      <Filter>Compatibility</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\abi_align.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\debug.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\sample.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\swap_bytes_impl.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\true.h">
+      <Filter>Internal headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include\fmt123.h">
+      <Filter>Public headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include\mpg123.h">
+      <Filter>Public headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include\out123.h">
+      <Filter>Public headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include\syn123.h">
+      <Filter>Public headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\mpg123config.h">
+      <Filter>Configuration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\version.h">
+      <Filter>Configuration</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="asm\dct36_avx.asm">
+      <Filter>Assembly\AVX</Filter>
+    </MASM>
+    <MASM Include="asm\dct36_x86_64.asm">
+      <Filter>Assembly\SSE</Filter>
+    </MASM>
+    <MASM Include="asm\dct64_avx_float.asm">
+      <Filter>Assembly\AVX</Filter>
+    </MASM>
+    <MASM Include="asm\dct64_x86_64_float.asm">
+      <Filter>Assembly\SSE</Filter>
+    </MASM>
+    <MASM Include="asm\getcpuflags_x86_64.asm">
+      <Filter>Assembly\CPU detection</Filter>
+    </MASM>
+    <MASM Include="asm\synth_stereo_avx_accurate.asm">
+      <Filter>Assembly\AVX</Filter>
+    </MASM>
+    <MASM Include="asm\synth_stereo_avx_float.asm">
+      <Filter>Assembly\AVX</Filter>
+    </MASM>
+    <MASM Include="asm\synth_stereo_avx_s32.asm">
+      <Filter>Assembly\AVX</Filter>
+    </MASM>
+    <MASM Include="asm\synth_stereo_x86_64_accurate.asm">
+      <Filter>Assembly\SSE</Filter>
+    </MASM>
+    <MASM Include="asm\synth_stereo_x86_64_float.asm">
+      <Filter>Assembly\SSE</Filter>
+    </MASM>
+    <MASM Include="asm\synth_stereo_x86_64_s32.asm">
+      <Filter>Assembly\SSE</Filter>
+    </MASM>
+    <MASM Include="asm\synth_x86_64_accurate.asm">
+      <Filter>Assembly\SSE</Filter>
+    </MASM>
+    <MASM Include="asm\synth_x86_64_float.asm">
+      <Filter>Assembly\SSE</Filter>
+    </MASM>
+    <MASM Include="asm\synth_x86_64_s32.asm">
+      <Filter>Assembly\SSE</Filter>
+    </MASM>
+  </ItemGroup>
+  <ItemGroup>
+    </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\libmpg123\mp3pro\mp3pro_packet.c">
+      <Filter>mp3pro</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\mp3pro\mp3pro_quant.c">
+      <Filter>mp3pro</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\mp3pro\mp3pro_render.cpp">
+      <Filter>mp3pro</Filter>
+    </ClCompile>
+    <ClCompile Include="src\libmpg123\mp3pro\mp3pro_lc_stereo.cpp">
+      <Filter>mp3pro</Filter>
+    </ClCompile>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_config.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_simd_cpu.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_simd_dispatch.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include\mpg123_mp3pro_simd.h">
+      <Filter>Public headers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_probe.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_probe_core.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_stream.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_stream_impl.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_packet.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_quant.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_float_tables.h" />
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_render.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_lc_stereo.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+
+
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_codebooks.inc">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+
+
+
+
+
+
+
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_parse_impl.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+    <ClInclude Include="src\libmpg123\mp3pro\mp3pro_probe_impl.h">
+      <Filter>mp3pro</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

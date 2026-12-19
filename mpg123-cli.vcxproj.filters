@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <ClCompile Include="src\audio.c" />
+    <ClCompile Include="src\common.c" />
+    <ClCompile Include="src\sysutil.c" />
+    <ClCompile Include="src\control_generic.c" />
+    <ClCompile Include="src\equalizer.c" />
+    <ClCompile Include="src\getlopt.c" />
+    <ClCompile Include="src\httpget.c" />
+    <ClCompile Include="src\resolver.c" />
+    <ClCompile Include="src\genre.c" />
+    <ClCompile Include="src\mpg123.c" />
+    <ClCompile Include="src\metaprint.c" />
+    <ClCompile Include="src\local.c" />
+    <ClCompile Include="src\playlist.c" />
+    <ClCompile Include="src\streamdump.c" />
+    <ClCompile Include="src\term.c" />
+    <ClCompile Include="src\term_win32.c" />
+    <ClCompile Include="src\win32_support.c" />
+    <ClCompile Include="src\libout123\libout123.c" />
+    <ClCompile Include="src\libout123\wav.c" />
+    <ClCompile Include="src\libout123\hextxt.c" />
+    <ClCompile Include="src\libout123\stringlists.c" />
+    <ClCompile Include="src\libout123\legacy_module.c" />
+    <ClCompile Include="src\libout123\modules\win32.c" />
+    <ClCompile Include="src\libsyn123\pinknoise.c" />
+    <ClCompile Include="src\libsyn123\geiger.c" />
+    <ClCompile Include="src\libsyn123\libsyn123.c" />
+    <ClCompile Include="src\libsyn123\volume.c" />
+    <ClCompile Include="src\libsyn123\resample.c" />
+    <ClCompile Include="src\libsyn123\filter.c" />
+    <ClCompile Include="src\libsyn123\sampleconv.c" />
+  </ItemGroup>
+</Project>
