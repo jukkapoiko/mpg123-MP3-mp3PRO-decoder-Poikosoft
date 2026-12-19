@@ -2,3 +2,6 @@ configure linguist-generated=true
 aclocal.m4 linguist-generated=true
 Makefile.in linguist-generated=true
 build/** linguist-vendored=true
+*.sh linguist-detectable=false
+*.c linguist-language=C
+*.cpp linguist-language=C++
