@@ -56,15 +56,6 @@ Windows executable/link verification requires the native toolchain.
 
 The mp3PRO processing engine automatically selects the best supported scalar, SSE2, AVX or AVX/FMA3 tier. The Float64 optimized kernels preserve operation order where necessary for the tested PCM to remain bit-identical to scalar reconstruction. The AVX/FMA3 tier deliberately uses non-fused AVX arithmetic to preserve rounding.
 
-| Fixture | Scalar optimization | SSE2 | AVX | AVX/FMA3 |
-|---|---:|---:|---:|---:|
-| Long stream | +15.8% | +24.6% | +49.2% | +62.4% |
-| LC-Stereo | +16.6% | +24.2% | +53.6% | +43.1% |
-| Conventional stereo | +15.6% | +22.8% | +60.2% | +62.9% |
-| Mono | +18.9% | +25.6% | +47.3% | +58.4% |
-
-Measured decoded-audio throughput gain versus the preceding scalar implementation on AMD EPYC x86-64, Linux/GCC, median of repeated single-CPU measurements. AVX and AVX/FMA3 share the same exact kernels; timing differences reflect measurement variation. Workload and platform affect actual performance, and these are not native Windows measurements.
-
 ## Accurate audio timing
 
 - Standard LAME Info/Xing and iTunSMPB gapless metadata handling.
