@@ -1,0 +1,4 @@
+configure linguist-generated=true
+aclocal.m4 linguist-generated=true
+Makefile.in linguist-generated=true
+build/** linguist-vendored=true
