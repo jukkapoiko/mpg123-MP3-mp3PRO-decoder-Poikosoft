@@ -5,3 +5,6 @@ build/** linguist-vendored=true
 *.sh linguist-detectable=false
 *.c linguist-language=C
 *.cpp linguist-language=C++
+*.c linguist-language=C linguist-detectable=true linguist-vendored=false
+*.h linguist-language=C linguist-detectable=true linguist-vendored=false
+*.cpp linguist-language=C++ linguist-detectable=true linguist-vendored=false
